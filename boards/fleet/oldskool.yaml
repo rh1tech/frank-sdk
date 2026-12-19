@@ -6,7 +6,9 @@ name: FRANK Oldskool
 slug: oldskool
 mcu: rp2350b
 role: single
-target: null
+target: OS
+target_differences:
+    psram_cs: the PGA2350 module carries the PSRAM (module_memory) on GP47
 caps:
 - CAP_SD
 - CAP_VIDEO_HDMI

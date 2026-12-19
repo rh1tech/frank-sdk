@@ -6,7 +6,7 @@ name: microFRANK
 slug: micro
 mcu: rp2350a
 role: single
-target: null
+target: MC
 caps:
 - CAP_PSRAM_QMI
 - CAP_SD
