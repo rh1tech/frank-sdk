@@ -1392,7 +1392,7 @@ const frank_board_desc_t frank_board_table[] = {
 },
 
 {
-    .id = FRANK_BOARD_OLIMEX_PICO_PC, .name = "Olimex PICO-PC (Pico 2)", .slug = "picopc",
+    .id = FRANK_BOARD_OLIMEX_PICO_PC, .name = "Olimex PICO-OP (Pico 2)", .slug = "picopc",
     .mcu = FRANK_MCU_RP2350A, .role = FRANK_ROLE_SINGLE,
     .caps = CAP_VIDEO_HDMI | CAP_VIDEO_VGA | CAP_SD | CAP_AUDIO_PWM | CAP_PS2 | CAP_GAMEPAD_NES | CAP_LED_PLAIN | CAP_USB_DEVICE | CAP_USB_HOST,
     .pico_socket = true, .module_memory = true,

@@ -1,12 +1,12 @@
-# Olimex PICO-PC (Pico 2): frank-test's descriptor, drafted from boards/pc.yaml (a frank-sdk
+# Olimex PICO-OP (Pico 2): frank-test's descriptor, drafted from boards/op.yaml (a frank-sdk
 # board, not FRANK's): no signature - its image declares the board.
 order: 22
 id: FRANK_BOARD_OLIMEX_PICO_PC
-name: Olimex PICO-PC (Pico 2)
+name: Olimex PICO-OP (Pico 2)
 slug: picopc
 mcu: rp2350a
 role: single
-target: PC
+target: OP
 target_differences:
   psram_cs: "a Pico-socket board: the PSRAM is the module's or the pads', found at run time (47, 8, 0)"
 caps:

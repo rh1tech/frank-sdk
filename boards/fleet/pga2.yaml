@@ -6,7 +6,7 @@ name: FRANK PGA rev B
 slug: pga2
 mcu: rp2350b
 role: single
-target: PG
+target: PB
 target_differences:
     psram_cs: the PGA2350 module carries the PSRAM (module_memory) on GP47
 caps:

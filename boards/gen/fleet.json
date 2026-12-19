@@ -1242,7 +1242,7 @@
   "slug": "pga2",
   "mcu": "rp2350b",
   "role": "single",
-  "target": "PG",
+  "target": "PB",
   "target_differences": {
    "psram_cs": "the PGA2350 module carries the PSRAM (module_memory) on GP47"
   },
@@ -1507,11 +1507,11 @@
  {
   "order": 22,
   "id": "FRANK_BOARD_OLIMEX_PICO_PC",
-  "name": "Olimex PICO-PC (Pico 2)",
+  "name": "Olimex PICO-OP (Pico 2)",
   "slug": "picopc",
   "mcu": "rp2350a",
   "role": "single",
-  "target": "PC",
+  "target": "OP",
   "target_differences": {
    "psram_cs": "a Pico-socket board: the PSRAM is the module's or the pads', found at run time (47, 8, 0)"
   },

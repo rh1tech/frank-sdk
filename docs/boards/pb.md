@@ -1,6 +1,6 @@
-# FRANK PGA rev B (single PGA2350, M2 pinout) — target `PG`
+# FRANK PGA rev B (single PGA2350, M2 pinout) — target `PB`
 
-Generated from [`boards/pg.yaml`](../../boards/pg.yaml) by `tools/gen_boards.py`. Do not edit.
+Generated from [`boards/pb.yaml`](../../boards/pb.yaml) by `tools/gen_boards.py`. Do not edit.
 
 - **MCU:** RP2350B, role single
 - **Covers:** FRANK PGA rev 2.00
