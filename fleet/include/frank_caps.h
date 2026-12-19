@@ -73,6 +73,14 @@ typedef enum {
     FRANK_BOARD_NEXT_B,           /* FRANK Next rev B: RV-3032, PCF8574 */
     /* Last for the same reason. FRANK_BOARD_FRANK_PGA is rev A. */
     FRANK_BOARD_FRANK_PGA2,       /* FRANK PGA rev B: DS3231, RS232, CVBS*/
+    /* frank-sdk boards that are not FRANK's, given descriptors so that
+     * frank-test has an image for every board the SDK builds for. Last
+     * for the same reason as the rest. */
+    FRANK_BOARD_FRUIT_JAM,        /* Adafruit Fruit Jam                 */
+    FRANK_BOARD_PICO_DV,          /* Pimoroni Pico DV Demo Base, Plus 2 */
+    FRANK_BOARD_TAILWIND,         /* UKTailwind Pico Computer 3         */
+    FRANK_BOARD_M1,               /* Murmulator 1 pinout, Pico 2        */
+    FRANK_BOARD_OLIMEX_PICO_PC,   /* Olimex PICO-PC, Pico 2             */
 
     FRANK_BOARD_COUNT
 } frank_board_id_t;
