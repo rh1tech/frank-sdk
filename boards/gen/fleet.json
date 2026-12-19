@@ -801,7 +801,7 @@
   "slug": "xt8086",
   "mcu": "rp2350b",
   "role": "single",
-  "target": null,
+  "target": "XT",
   "caps": [
    "CAP_PSRAM_QMI",
    "CAP_SD",

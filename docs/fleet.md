@@ -17,7 +17,7 @@ frank-sdk build target it runs as, cross-checked pin for pin.
 | 8 | Core 2 / FRANK Next (slave) | `core2-slave` | rp2350a | slave | `SL` | 6 |
 | 9 | FRANK Next rev A | `next` | rp2350b | master | `NA` | 9 |
 | 10 | Z0pa | `z0pa` | rp2350b | single | `Z0` | 10 |
-| 11 | xt8086 | `xt8086` | rp2350b | single | — | 10 |
+| 11 | xt8086 | `xt8086` | rp2350b | single | `XT` | 10 |
 | 12 | FRANK ZX | `zx` | rp2350b | single | `ZX` | 12 |
 | 13 | FRANK Z0 | `z0` | rp2350b | single | `FZ` | 10 |
 | 14 | Olimex RP2350pc | `rp2350pc` | rp2350b | single | `OL` | 7 |

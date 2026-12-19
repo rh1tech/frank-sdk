@@ -4759,7 +4759,32 @@
   "flash": {
    "bytes": "16M"
   },
-  "gpio": {},
+  "gpio": {
+   "30": [
+    "video.vga"
+   ],
+   "31": [
+    "video.vga"
+   ],
+   "32": [
+    "video.vga"
+   ],
+   "33": [
+    "video.vga"
+   ],
+   "34": [
+    "video.vga"
+   ],
+   "35": [
+    "video.vga"
+   ],
+   "36": [
+    "video.vga"
+   ],
+   "37": [
+    "video.vga"
+   ]
+  },
   "id": "XT",
   "mcu": "rp2350b",
   "name": "xt8086 (board found at run time, no console)",
@@ -4768,7 +4793,12 @@
   "runtime": true,
   "sources": [
    "frank-test boards/frank_xt8086.h, boards/fleet/xt8086.yaml"
-  ]
+  ],
+  "video": {
+   "vga": {
+    "base": 30
+   }
+  }
  },
  "Z0": {
   "audio": {
