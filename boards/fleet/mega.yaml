@@ -66,8 +66,6 @@ pins:
   ay_srclk: 10
   ay_ser: 11
   dip: 22
-video_default: auto
-i2s_lr_swapped: false
 signature_name: sig_megafrank
 signature:
   0: high

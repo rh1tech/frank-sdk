@@ -57,8 +57,6 @@ pins:
   tape_in: 22
   i2c_sda: 28
   i2c_scl: 29
-video_default: auto
-i2s_lr_swapped: false
 signature_name: sig_frank_pga
 signature:
   0: high
