@@ -427,7 +427,7 @@ static const pinsig_entry_t sig_next_b[] = {
  * mouse pull-ups, the ESP-01S strapping pins, the MAX232 side's 4.7K
  * pull-ups on GP39 and GP42, the SDIO copy's 10K on DAT0 (GP43) and none
  * on its clock (GP40), and the module's PSRAM select. */
-static const pinsig_entry_t sig_frank_pga2[] = {
+static const pinsig_entry_t sig_frank_pga_b[] = {
     { 0, PINSIG_HIGH },
     { 1, PINSIG_HIGH },
     { 2, PINSIG_HIGH },
@@ -1252,7 +1252,7 @@ const frank_board_desc_t frank_board_table[] = {
     /* The ESP-01 and the RS232 share UART1 on GP38/39. The MAX232's receive
      * outputs reach the ESP lines only through Schottkys and sit high with
      * nothing on J7, so the ESP row works with the port idle. */
-    .id = FRANK_BOARD_FRANK_PGA2, .name = "FRANK PGA rev B", .slug = "pga2",
+    .id = FRANK_BOARD_FRANK_PGA_B, .name = "FRANK PGA rev B", .slug = "pga_b",
     .mcu = FRANK_MCU_RP2350B, .role = FRANK_ROLE_SINGLE,
     .caps = CAP_SD | CAP_VIDEO_HDMI | CAP_VIDEO_VGA | CAP_VIDEO_COMPOSITE | CAP_AUDIO_I2S | CAP_USB_DEVICE | CAP_USB_HOST | CAP_USB_HUB | CAP_USB_MUX | CAP_PS2 | CAP_TAPE_IN | CAP_I2C | CAP_RTC_DS3231 | CAP_ESP01 | CAP_LED_PLAIN,
     .pico_socket = false, .module_memory = true,
@@ -1274,7 +1274,7 @@ const frank_board_desc_t frank_board_table[] = {
         .link_db_out = PIN_NC, .link_db_in = PIN_NC, .link_run = PIN_NC, .xp_slave_run = PIN_NC,
         .xp_sd_cd = PIN_NC, .xp_usb_hub = PIN_NC, .cvbs = 30,
     },
-    .sig = sig_frank_pga2, .sig_len = 11,
+    .sig = sig_frank_pga_b, .sig_len = 11,
     .flash_bytes = 0u, .psram_bytes = 0u,
     .manual_note = "ESP-01 and RS232 share GP38/39: leave J7 unplugged for the ESP row. JP2 lets the RP reset the ESP. JP1 drops the mouse pull-ups when J10 is the UART. The USB mux is a switch.",
 },

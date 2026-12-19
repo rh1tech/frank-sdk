@@ -1,9 +1,9 @@
 # FRANK PGA rev B: frank-test's run-time descriptor (rev 2.00 of
 # murmulator hardware/frank_pga). Edit here, gen_boards.py writes the C table.
 order: 17
-id: FRANK_BOARD_FRANK_PGA2
+id: FRANK_BOARD_FRANK_PGA_B
 name: FRANK PGA rev B
-slug: pga2
+slug: pga_b
 mcu: rp2350b
 role: single
 target: PB
@@ -51,7 +51,7 @@ pins:
   i2c_scl: 29
   tape_in: 22
   cvbs: 30
-signature_name: sig_frank_pga2
+signature_name: sig_frank_pga_b
 signature:
   0: high
   1: high

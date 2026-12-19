@@ -72,7 +72,7 @@ typedef enum {
     /* Last for the same reason. FRANK_BOARD_NEXT above is rev A. */
     FRANK_BOARD_NEXT_B,           /* FRANK Next rev B: RV-3032, PCF8574 */
     /* Last for the same reason. FRANK_BOARD_FRANK_PGA is rev A. */
-    FRANK_BOARD_FRANK_PGA2,       /* FRANK PGA rev B: DS3231, RS232, CVBS*/
+    FRANK_BOARD_FRANK_PGA_B,       /* FRANK PGA rev B: DS3231, RS232, CVBS*/
     /* frank-sdk boards that are not FRANK's, given descriptors so that
      * frank-test has an image for every board the SDK builds for. Last
      * for the same reason as the rest. */

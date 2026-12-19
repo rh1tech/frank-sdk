@@ -8,7 +8,7 @@ mcu: rp2350b
 role: single
 sources:
   - murmulator hardware/frank_pga docs/2/00/schematics.pdf (rev 2.00)
-  - frank-test core/board_table.c FRANK_BOARD_FRANK_PGA2 (measured on the bench)
+  - frank-test core/board_table.c FRANK_BOARD_FRANK_PGA_B (measured on the bench)
 flash: {bytes: 16M, part: W25Q128JV}       # inside the PGA2350
 psram: {cs: 47, bytes: 8M, part: APS6404L} # inside the PGA2350
 clocks:                 # the M2's; FRANK_VIDEO_OUT=cvbs runs the build at 315 MHz

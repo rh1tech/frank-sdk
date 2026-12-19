@@ -4242,7 +4242,7 @@
   ],
   "sources": [
    "murmulator hardware/frank_pga docs/2/00/schematics.pdf (rev 2.00)",
-   "frank-test core/board_table.c FRANK_BOARD_FRANK_PGA2 (measured on the bench)"
+   "frank-test core/board_table.c FRANK_BOARD_FRANK_PGA_B (measured on the bench)"
   ],
   "tape_in": 22,
   "usb": {

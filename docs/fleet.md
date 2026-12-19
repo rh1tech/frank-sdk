@@ -23,7 +23,7 @@ frank-sdk build target it runs as, cross-checked pin for pin.
 | 14 | Olimex RP2350pc | `rp2350pc` | rp2350b | single | `OL` | 7 |
 | 15 | FRANK Nano | `nano` | rp2350a | single | `FN` | 6 |
 | 16 | FRANK Next rev B | `next_b` | rp2350b | master | `NB` | 9 |
-| 17 | FRANK PGA rev B | `pga2` | rp2350b | single | `PB` | 11 |
+| 17 | FRANK PGA rev B | `pga_b` | rp2350b | single | `PB` | 11 |
 | 18 | Adafruit Fruit Jam | `fruitjam` | rp2350b | single | `AF` | 0 |
 | 19 | Pimoroni Pico DV Demo Base | `picodv` | rp2350b | single | `DV` | 0 |
 | 20 | UKTailwind Pico Computer 3 | `tailwind` | rp2350b | single | `TW` | 0 |
