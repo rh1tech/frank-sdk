@@ -231,6 +231,11 @@ typedef struct {
      * USB-C, and a USB host image then faces the cable it was flashed
      * through instead of the keyboard ports. */
     int8_t xp_slave_run, xp_sd_cd, xp_usb_hub;
+
+    /* Composite from one pin (frank-sdk's video.cvbs, drivers/video/cvbs):
+     * NTSC, the pin through 75R to the socket. NC on boards whose
+     * composite, if any, is the 8-pin DAC at video_base. */
+    int8_t cvbs;
 } frank_pins_t;
 
 /* ------------------------------------------------------------------ */

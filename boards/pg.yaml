@@ -1,8 +1,8 @@
-# FRANK PGA rev 2 — a single PGA2350 on the Murmulator 2.0 pinout, with a
+# FRANK PGA rev B (2.00) — a single PGA2350 on the Murmulator 2.0 pinout, with a
 # one-pin composite output, a DS3231 and an RS232 port that shares the ESP-01's
 # UART. The M2 pinout's HDMI/VGA, SD, audio, PS/2 and LED pins are unchanged.
 id: PG
-name: FRANK PGA rev 2 (single PGA2350, M2 pinout)
+name: FRANK PGA rev B (single PGA2350, M2 pinout)
 covers: [FRANK PGA rev 2.00]
 mcu: rp2350b
 role: single

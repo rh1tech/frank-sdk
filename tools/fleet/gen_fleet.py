@@ -122,6 +122,7 @@ def target_pins(t: dict, fleet_mcu: str) -> dict[str, int]:
     put("i2c_sda", i2c.get("sda"))
     put("i2c_scl", i2c.get("scl"))
     put("pio_usb_dp", t.get("usb", {}).get("pio_usb_dp"))
+    put("cvbs", t.get("video", {}).get("cvbs", {}).get("pin"))
     put("tape_in", t.get("tape_in"))
     lk = t.get("link", {})
     for a_, b_ in (("a_data", "link_a_data"), ("b_data", "link_b_data"), ("fs", "link_fs"),

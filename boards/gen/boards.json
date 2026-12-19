@@ -4198,7 +4198,7 @@
    "plain": 25
   },
   "mcu": "rp2350b",
-  "name": "FRANK PGA rev 2 (single PGA2350, M2 pinout)",
+  "name": "FRANK PGA rev B (single PGA2350, M2 pinout)",
   "pio": {
    "i2s": 2,
    "ps2": 0,

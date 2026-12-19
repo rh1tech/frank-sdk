@@ -1,4 +1,4 @@
-# FRANK PGA rev 2 (single PGA2350, M2 pinout) — target `PG`
+# FRANK PGA rev B (single PGA2350, M2 pinout) — target `PG`
 
 Generated from [`boards/pg.yaml`](../../boards/pg.yaml) by `tools/gen_boards.py`. Do not edit.
 

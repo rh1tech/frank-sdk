@@ -13,6 +13,7 @@ caps:
 - CAP_SD
 - CAP_VIDEO_HDMI
 - CAP_VIDEO_VGA
+- CAP_VIDEO_COMPOSITE
 - CAP_AUDIO_I2S
 - CAP_USB_DEVICE
 - CAP_USB_HOST
@@ -49,6 +50,7 @@ pins:
   i2c_sda: 28
   i2c_scl: 29
   tape_in: 22
+  cvbs: 30
 signature_name: sig_frank_pga2
 signature:
   0: high
